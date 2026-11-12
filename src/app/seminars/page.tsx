@@ -43,10 +43,13 @@ export default function SeminarsPage() {
                   <p className="mt-1 text-xs text-earth-soft">
                     {s.date} · {s.mode}
                   </p>
-                  <p className="text-xs text-earth-soft">Duration: {s.duration}</p>
+                  <p className="text-xs text-earth-soft">
+                    {s.duration ? `Duration: ${s.duration} · ` : ""}
+                    {s.fee}
+                  </p>
                   <div className="mt-3">
-                    <Button href="/contact?subject=seminar" variant="outline" className="!px-4 !py-2 text-xs">
-                      Register Interest
+                    <Button href="/seminars/register" variant="outline" className="!px-4 !py-2 text-xs">
+                      Register Now
                     </Button>
                   </div>
                 </div>

@@ -6,6 +6,7 @@ export const site = {
   tagline: "Sacred Traditions. Krishna Conscious Living. Spiritual Growth.",
   whatsapp: "+91 9818565310",
   whatsappLink: "https://wa.me/919818565310",
+    seminarWhatsappGroup: "", // paste the group invite link here later
   email: "sukavakadas@gmail.com",
   location: "Delhi NCR (In-person by arrangement)",
   global: "Online sessions available worldwide",
@@ -118,12 +119,18 @@ export const courses = [
   "Srila Prabhupada Books (Selected Texts)",
 ];
 
-export const upcomingSeminars = [
+export const upcomingSeminars: {
+  title: string;
+  date: string;
+  mode: string;
+  fee: string;
+  duration?: string;
+}[] = [
   {
-    title: "Creating a Krishna-Conscious Home",
-    date: "COMING SOON",
+    title: "Entering the Grihastha Ashram",
+    date: "Date & time to be announced",
     mode: "Online",
-    duration: "1.5 hours",
+    fee: "Voluntary donation",
   },
 ];
 
