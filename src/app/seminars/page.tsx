@@ -29,7 +29,7 @@ export default function SeminarsPage() {
         </div>
 
         <div>
-          <h2 className="text-2xl">Upcoming Seminars</h2>
+          <h2 className="text-3xl">Upcoming Online Seminars</h2>
           <div className="mt-6 space-y-5">
             {upcomingSeminars.map((s) => (
               <Card key={s.title} className="flex gap-4">
@@ -45,7 +45,7 @@ export default function SeminarsPage() {
                   </p>
                   <p className="text-xs text-earth-soft">
                     {s.duration ? `Duration: ${s.duration} · ` : ""}
-                    {s.fee}
+                    {/* {s.fee} */}
                   </p>
                   <div className="mt-3">
                     <Button href="/seminars/register" variant="outline" className="!px-4 !py-2 text-xs">

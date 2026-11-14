@@ -143,8 +143,7 @@ export default function RegisterForm({ seminars, groupLink, chatLink }: Props) {
       <label className="flex items-start gap-3 text-sm text-earth-soft">
         <input type="checkbox" name="consent" required className="mt-1 h-4 w-4 accent-[#2f4a3a]" />
         <span>
-          I agree to be contacted by email or WhatsApp about this seminar. The
-          seminar is offered on a voluntary donation basis.
+          I agree to be contacted by email or WhatsApp about this seminar. 
         </span>
       </label>
 
