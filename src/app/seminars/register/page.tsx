@@ -14,13 +14,16 @@ export default function RegisterPage() {
       <PageHero
         eyebrow="Seminar Registration"
         title="Reserve Your Place"
-        subtitle="Offered on a voluntary donation basis. Date and joining details will be shared with registered participants."
+                subtitle="Offered on a voluntary donation basis. The joining link will be shared with registered participants."
       />
       <Container className="max-w-xl py-14">
         <RegisterForm
           seminars={upcomingSeminars.map((s) => s.title)}
           groupLink={site.seminarWhatsappGroup}
           chatLink={site.whatsappLink}
+                    schedules={Object.fromEntries(
+            upcomingSeminars.map((s) => [s.title, s.schedule ?? []]),
+          )}
         />
       </Container>
     </>

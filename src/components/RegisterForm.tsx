@@ -13,10 +13,12 @@ type Props = {
   /** WhatsApp group invite link; falls back to a chat link when empty. */
   groupLink: string;
   chatLink: string;
+  schedules: Record<string, { day: string; time: string }[]>;
 };
 
-export default function RegisterForm({ seminars, groupLink, chatLink }: Props) {
+export default function RegisterForm({ seminars, groupLink, chatLink, schedules }: Props) {
   const [status, setStatus] = useState<Status>("idle");
+    const [done, setDone] = useState("");
   const [error, setError] = useState("");
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
@@ -36,6 +38,7 @@ export default function RegisterForm({ seminars, groupLink, chatLink }: Props) {
         throw new Error(j.error ?? "failed");
       }
       form.reset();
+            setDone(String(data.seminar));
       setStatus("sent");
     } catch (err) {
       setError(err instanceof Error && err.message !== "failed" ? err.message : "");
@@ -43,14 +46,27 @@ export default function RegisterForm({ seminars, groupLink, chatLink }: Props) {
     }
   }
 
-  if (status === "sent") {
+    if (status === "sent") {
+    const schedule = schedules[done] ?? [];
     return (
       <div className="rounded-md border border-gold/40 bg-ivory p-6 text-center sm:p-8" role="status">
         <h2 className="text-2xl">Hare Kṛṣṇa — you are registered</h2>
-        <p className="mt-3 text-earth-soft">
+        <p className="mt-3 text-sm font-medium uppercase tracking-wider text-forest">
+          {done} Seminar
+        </p>
+        {schedule.length > 0 && (
+          <ul className="mx-auto mt-4 max-w-sm divide-y divide-gold/25 rounded-sm border border-gold/30 text-left text-sm">
+            {schedule.map((r) => (
+              <li key={r.day} className="flex justify-between gap-4 px-4 py-2.5">
+                <span className="font-medium text-forest">{r.day}</span>
+                <span className="text-earth-soft">{r.time}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+        <p className="mt-4 text-earth-soft">
           A confirmation has been sent to your email (please check spam if you
-          don&rsquo;t see it). We will share the date, time and joining link
-          before the seminar.
+          don&rsquo;t see it). The joining link will be shared before the seminar.
         </p>
         <a
           href={groupLink || chatLink}
@@ -58,7 +74,7 @@ export default function RegisterForm({ seminars, groupLink, chatLink }: Props) {
           rel="noopener noreferrer"
           className="mt-6 inline-flex items-center justify-center rounded-sm bg-[#25D366] px-6 py-3 text-sm font-medium tracking-wide text-white transition hover:brightness-95"
         >
-          {groupLink ? "Join the WhatsApp group" : "Message us on WhatsApp"}
+          {groupLink ? "Join the WhatsApp group" : "Message us on WhatsApp +91-9818565310"}
         </a>
       </div>
     );

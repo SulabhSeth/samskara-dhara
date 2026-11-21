@@ -122,13 +122,19 @@ export const courses = [
 export const upcomingSeminars: {
   title: string;
   date: string;
+  schedule?: { day: string; time: string }[];
   mode: string;
   fee: string;
   duration?: string;
 }[] = [
   {
     title: "Entering the Grihastha Ashram",
-    date: "Date & time to be announced",
+    date: "11–13 December",
+    schedule: [
+      { day: "11th December", time: "6 pm – 8 pm" },
+      { day: "12th December", time: "6 pm – 8 pm" },
+      { day: "13th December", time: "12 pm – 2 pm" },
+    ],
     mode: "Online",
     fee: "Voluntary donation",
   },
