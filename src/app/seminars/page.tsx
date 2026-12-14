@@ -34,7 +34,7 @@ export default function SeminarsPage() {
             {upcomingSeminars.map((s) => (
               <Card key={s.title} className="flex gap-4">
                 <Photo
-                  name="seminar-krishna-home"
+                  name={s.image}
                   sizes="240px"
                   className="h-36 w-44 shrink-0 rounded-sm"
                 />

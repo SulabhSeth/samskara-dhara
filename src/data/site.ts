@@ -114,7 +114,7 @@ export const courses = [
   "Vaishnav Samskaras",
   "Deity Worship at Home (Basic & Elaborate)",
   "Entering the Grihastha Ashram",
-  "Grhastha Ashram – Culture & Harmonising It",
+  "Family life as an Ashram - Secrets of Success",
   "Bhagavad Gita (Overview / Detailed Study)",
   "Srila Prabhupada Books (Selected Texts)",
 ];
@@ -122,6 +122,7 @@ export const courses = [
 export const upcomingSeminars: {
   title: string;
   date: string;
+  image: ImageKey;
   schedule?: { day: string; time: string }[];
   mode: string;
   fee: string;
@@ -129,15 +130,40 @@ export const upcomingSeminars: {
 }[] = [
   {
     title: "Entering the Grihastha Ashram",
-    date: "11–13 December",
-    schedule: [
-      { day: "11th December", time: "6 pm – 8 pm" },
-      { day: "12th December", time: "6 pm – 8 pm" },
-      { day: "13th December", time: "12 pm – 2 pm" },
-    ],
+    image: "seminar-krishna-home",
+    date: "Will be released soon",
+    // schedule: [
+    //   { day: "11th December", time: "6 pm – 8 pm" },
+    //   { day: "12th December", time: "6 pm – 8 pm" },
+    //   { day: "13th December", time: "12 pm – 2 pm" },
+    // ],
     mode: "Online",
     fee: "Voluntary donation",
   },
+  {
+    title: "Deity Worship at Home (Basic & Elaborate)",
+    image: "blog-deity-worship",
+    date: "Will be released soon",
+    // schedule: [
+    //   { day: "11th December", time: "6 pm – 8 pm" },
+    //   { day: "12th December", time: "6 pm – 8 pm" },
+    //   { day: "13th December", time: "12 pm – 2 pm" },
+    // ],
+    mode: "Online",
+    fee: "Voluntary donation",
+  },
+  {
+    title: "Family life as an Ashram - Secrets of Success",
+    image: "service-family-life-ashram",
+    date: "Will be released soon",
+    // schedule: [
+    //   { day: "11th December", time: "6 pm – 8 pm" },
+    //   { day: "12th December", time: "6 pm – 8 pm" },
+    //   { day: "13th December", time: "12 pm – 2 pm" },
+    // ],
+    mode: "Online",
+    fee: "Voluntary donation",
+  }
 ];
 
 export const posts = [

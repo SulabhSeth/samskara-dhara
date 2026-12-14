@@ -14,6 +14,8 @@ export type ImageKey =
   | "service-education"
   | "service-counselling"
   | "seminar-krishna-home"
+  | "blog-deity-worship"
+  | "service-family-life-ashram"
   | "blog-grihastha"
   | "blog-deity-worship"
   | "blog-gita"

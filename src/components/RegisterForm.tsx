@@ -54,7 +54,7 @@ export default function RegisterForm({ seminars, groupLink, chatLink, schedules 
         <p className="mt-3 text-sm font-medium uppercase tracking-wider text-forest">
           {done} Seminar
         </p>
-        {schedule.length > 0 && (
+                {schedule.length > 0 ? (
           <ul className="mx-auto mt-4 max-w-sm divide-y divide-gold/25 rounded-sm border border-gold/30 text-left text-sm">
             {schedule.map((r) => (
               <li key={r.day} className="flex justify-between gap-4 px-4 py-2.5">
@@ -63,6 +63,10 @@ export default function RegisterForm({ seminars, groupLink, chatLink, schedules 
               </li>
             ))}
           </ul>
+        ) : (
+          <p className="mt-4 rounded-sm border border-gold/30 px-4 py-3 text-sm text-forest">
+            Dates will be released soon. You will be informed on your WhatsApp number.
+          </p>
         )}
         <p className="mt-4 text-earth-soft">
           A confirmation has been sent to your email (please check spam if you
@@ -74,7 +78,7 @@ export default function RegisterForm({ seminars, groupLink, chatLink, schedules 
           rel="noopener noreferrer"
           className="mt-6 inline-flex items-center justify-center rounded-sm bg-[#25D366] px-6 py-3 text-sm font-medium tracking-wide text-white transition hover:brightness-95"
         >
-          {groupLink ? "Join the WhatsApp group" : "Message us on WhatsApp +91-9818565310"}
+          {groupLink ? "Join the WhatsApp group" : "For Details contact WhatsApp +91-9818565310"}
         </a>
       </div>
     );
