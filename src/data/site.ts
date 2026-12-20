@@ -132,11 +132,11 @@ export const upcomingSeminars: {
     title: "Entering the Grihastha Ashram",
     image: "seminar-krishna-home",
     date: "Will be released soon",
-    // schedule: [
-    //   { day: "11th December", time: "6 pm – 8 pm" },
-    //   { day: "12th December", time: "6 pm – 8 pm" },
-    //   { day: "13th December", time: "12 pm – 2 pm" },
-    // ],
+    schedule: [
+      { day: "25th December", time: "6 pm – 8 pm" },
+      { day: "26th December", time: "6 pm – 8 pm" },
+      { day: "27th December", time: "12 pm – 2 pm" },
+    ],
     mode: "Online",
     fee: "Voluntary donation",
   },

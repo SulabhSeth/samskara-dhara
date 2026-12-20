@@ -65,7 +65,7 @@ export default function RegisterForm({ seminars, groupLink, chatLink, schedules 
           </ul>
         ) : (
           <p className="mt-4 rounded-sm border border-gold/30 px-4 py-3 text-sm text-forest">
-            Dates will be released soon. You will be informed on your WhatsApp number.
+            25th - 27th December, 6 pm – 8 pm (25th & 26th) and 12 pm – 2 pm (27th)
           </p>
         )}
         <p className="mt-4 text-earth-soft">
